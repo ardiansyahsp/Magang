@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinas Arsip dan Perpustakaan Kota Semarang</title>
+  <meta name="description" content="Website resmi Dinas Arsip dan Perpustakaan Kota Semarang - Layanan kearsipan dan perpustakaan untuk masyarakat Kota Semarang">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Sans+3:wght@400;600;700&family=Tangerine:wght@700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg width="40" height="40" viewBox="0 0 40 40">
+            <rect x="2" y="2" width="16" height="16" fill="#e74c3c" rx="2"/>
+            <rect x="22" y="2" width="16" height="16" fill="#f39c12" rx="2"/>
+            <rect x="2" y="22" width="16" height="16" fill="#27ae60" rx="2"/>
+            <rect x="22" y="22" width="16" height="16" fill="#3498db" rx="2"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">DINAS ARSIP DAN PERPUSTAKAAN</span>
+          <span class="logo-subtitle">KOTA SEMARANG</span>
+        </div>
+      </a>
+      <div class="navbar-menu" id="nav-menu">
+        <a href="#" class="active" id="nav-beranda">BERANDA</a>
+        <a href="#" id="nav-profil">PROFIL</a>
+        <a href="#" id="nav-ppid">PPID</a>
+        <a href="#" id="nav-faq">FAQ</a>
+        <a href="#" id="nav-kontak">KONTAK</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero-section">
+    <div class="hero-bg-shapes">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="hero-shape hero-shape-2"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <p class="hero-welcome">SELAMAT DATANG DI WEBSITE</p>
+        <h1 class="hero-title">
+          DINAS ARSIP DAN PERPUSTAKAAN<br>
+          KOTA SEMARANG
+        </h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS CAROUSEL (overlapping hero) -->
+  <section class="news-section" id="news-carousel">
+    <div class="container">
+      <div class="news-card">
+        <img src="https://picsum.photos/746/280?random=1" alt="Pameran Arsip Kota">
+        <div class="news-card-body">
+          <h3>PAMERAN ARSIP KOTA</h3>
+          <p>Mulai Pekan ini di Gedung Arpus Semarang</p>
+        </div>
+        <div class="news-card-footer">
+          <div class="dots">
+            <span class="active"></span><span></span><span></span><span></span>
+          </div>
+          <button class="btn-read" id="btn-read-more">Baca Selengkapnya</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADDRESS BAR -->
+  <div class="address-bar" id="address-bar">
+    <p>Jl. Prof. Sudarto No. 116, Kel. Sumurboto, Kec. Banyumanik, Kota Semarang, Jawa Tengah 50269</p>
+  </div>
+
+  <!-- MENU KAMI -->
+  <section class="menu-section" id="menu-section">
+    <h2><span class="gold underline">Menu</span> <span class="gold underline">Kami</span></h2>
+    <div class="container">
+      <div class="menu-grid">
+
+        <!-- Agenda -->
+        <div class="menu-card" id="card-agenda">
+          <div class="menu-card-icon-wrap">
+            <svg class="menu-card-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="10" y="15" width="60" height="50" rx="5" fill="none" stroke="white" stroke-width="3"/>
+              <rect x="10" y="15" width="60" height="15" rx="5" fill="white" fill-opacity="0.3"/>
+              <line x1="25" y1="10" x2="25" y2="22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <line x1="55" y1="10" x2="55" y2="22" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <rect x="20" y="38" width="10" height="8" rx="1" fill="white" fill-opacity="0.5"/>
+              <rect x="35" y="38" width="10" height="8" rx="1" fill="white" fill-opacity="0.5"/>
+              <rect x="50" y="38" width="10" height="8" rx="1" fill="white" fill-opacity="0.5"/>
+              <rect x="20" y="50" width="10" height="8" rx="1" fill="white" fill-opacity="0.5"/>
+              <rect x="35" y="50" width="10" height="8" rx="1" fill="white" fill-opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>AGENDA</h3>
+          <a href="#" class="menu-btn">ACARA DINAS</a>
+          <a href="#" class="menu-btn">ACARA PEMKOT</a>
+          <a href="#" class="menu-btn">ACARA PERPUSNAS</a>
+          <a href="#" class="menu-btn">ACARA ANRI</a>
+        </div>
+
+        <!-- Media Siar -->
+        <div class="menu-card" id="card-media-siar">
+          <div class="menu-card-icon-wrap">
+            <svg class="menu-card-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="15" y="10" width="50" height="45" rx="4" fill="none" stroke="white" stroke-width="3"/>
+              <line x1="40" y1="55" x2="40" y2="65" stroke="white" stroke-width="3"/>
+              <line x1="28" y1="65" x2="52" y2="65" stroke="white" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="40" cy="32" r="8" fill="none" stroke="white" stroke-width="2.5"/>
+              <path d="M52 20 C56 24, 56 40, 52 44" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M28 20 C24 24, 24 40, 28 44" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>MEDIA SIAR</h3>
+          <a href="#" class="menu-btn">SOBAT BUKU</a>
+          <a href="#" class="menu-btn">VIDEO CONVERENCE</a>
+          <a href="#" class="menu-btn">E-RADIO</a>
+          <a href="#" class="menu-btn">STREAMING</a>
+        </div>
+
+        <!-- Galery -->
+        <div class="menu-card" id="card-galery">
+          <div class="menu-card-icon-wrap">
+            <svg class="menu-card-icon" viewBox="0 0 80 80" fill="none">
+              <rect x="5" y="20" width="30" height="22" rx="3" fill="none" stroke="white" stroke-width="2.5"/>
+              <rect x="25" y="12" width="30" height="22" rx="3" fill="none" stroke="white" stroke-width="2.5"/>
+              <rect x="45" y="20" width="30" height="22" rx="3" fill="none" stroke="white" stroke-width="2.5"/>
+              <rect x="15" y="48" width="50" height="22" rx="3" fill="none" stroke="white" stroke-width="2.5"/>
+              <circle cx="30" cy="57" r="4" fill="white" fill-opacity="0.4"/>
+              <path d="M42 65 L50 52 L58 65" stroke="white" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3>GALERY</h3>
+          <a href="#" class="menu-btn">FOTO</a>
+          <a href="#" class="menu-btn">VIDEO</a>
+          <a href="#" class="menu-btn">BROSUR/POSTER</a>
+          <a href="#" class="menu-btn">ARSIP DOKUMENTER</a>
+        </div>
+
+        <!-- Sibaja -->
+        <div class="menu-card sibaja" id="card-sibaja">
+          <p class="sibaja-title">Sibaja</p>
+          <p class="sibaja-sub">Senarai Istilah<br>Budaya Jawa</p>
+          <div class="search-pill">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C8.01 14 6 11.99 6 9.5S8.01 5 10.5 5 15 7.01 15 9.5 12.99 14 10.5 14z" fill="#888"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm5.91-3c-.49 0-.9.36-.98.85C16.52 14.48 14.47 16 12 16s-4.52-1.52-4.93-3.65A1 1 0 006.09 12C5.51 15.08 8.39 18 12 18s6.49-2.92 6.91-6.15a1 1 0 00-.98-.85z" fill="#888"/></svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SEARCH + GELIAT BERGEMA -->
+  <section class="search-actions" id="search-section">
+    <div class="container">
+      <div class="search-bar">
+        <div class="search-input-wrap">
+          <svg width="24" height="24" fill="#888" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5z"/></svg>
+          <input type="text" placeholder="Cari....." id="search-input">
+        </div>
+        <button class="btn-search" id="btn-search">Cari</button>
+      </div>
+
+      <div class="geliat-bergema">
+        <h2 class="geliat-title">GELIAT BERGEMA</h2>
+        <p class="geliat-subtitle">Gerakan Literasi Membuat Bergema Bersama</p>
+        <p class="geliat-subtitle2">Cerdas Peduli Arsip Dipadu Bergema Bersama</p>
+      </div>
+
+      <div class="quick-actions">
+        <a href="#" class="quick-action" id="qa-cari-buku">
+          <div class="quick-action-circle">
+            <svg viewBox="0 0 24 24"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg>
+          </div>
+          <span>CARI BUKU</span>
+        </a>
+        <a href="#" class="quick-action" id="qa-cari-arsip">
+          <div class="quick-action-circle">
+            <svg viewBox="0 0 24 24"><path d="M20.54 5.23l-1.39-1.68C18.88 3.21 18.47 3 18 3H6c-.47 0-.88.21-1.16.55L3.46 5.23C3.17 5.57 3 6.02 3 6.5V19c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V6.5c0-.48-.17-.93-.46-1.27z"/></svg>
+          </div>
+          <span>CARI ARSIP</span>
+        </a>
+        <a href="#" class="quick-action" id="qa-cari-peraturan">
+          <div class="quick-action-circle">
+            <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13z"/></svg>
+          </div>
+          <span>CARI PERATURAN</span>
+        </a>
+        <a href="#" class="quick-action" id="qa-usulan-buku">
+          <div class="quick-action-circle">
+            <svg viewBox="0 0 24 24"><path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/></svg>
+          </div>
+          <span>USULAN BUKU</span>
+        </a>
+        <a href="#" class="quick-action" id="qa-donasi-buku">
+          <div class="quick-action-circle">
+            <svg viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3z"/></svg>
+          </div>
+          <span>DONASI BUKU</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKS + NEWS + TRENDING -->
+  <section class="content-section" id="content-section">
+    <div class="container content-grid">
+
+      <div class="main-content">
+        <h2 class="section-title">Buku Terbaru</h2>
+        <div class="book-row">
+          <div class="book-item">
+            <img class="book-cover" src="https://picsum.photos/155/225?random=10" alt="Pergi">
+            <p class="book-title">Pergi</p>
+          </div>
+          <div class="book-item">
+            <img class="book-cover" src="https://picsum.photos/155/225?random=11" alt="Pulang">
+            <p class="book-title">Pulang</p>
+          </div>
+          <div class="book-item">
+            <img class="book-cover" src="https://picsum.photos/155/225?random=12" alt="Bertemu Kamu">
+            <p class="book-title">Bertemu Kamu</p>
+          </div>
+          <div class="book-item">
+            <img class="book-cover" src="https://picsum.photos/155/225?random=13" alt="Rindu">
+            <p class="book-title">Rindu</p>
+          </div>
+          <div class="book-item">
+            <img class="book-cover" src="https://picsum.photos/155/225?random=14" alt="Hujan">
+            <p class="book-title">Hujan</p>
+          </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top:48px">Berita Terbaru</h2>
+        <div class="news-row">
+          <div class="news-item" id="news-1">
+            <img src="https://picsum.photos/277/143?random=20" alt="Berita 1">
+            <p>Judul Berita</p>
+          </div>
+          <div class="news-item" id="news-2">
+            <img src="https://picsum.photos/277/143?random=21" alt="Berita 2">
+            <p>Judul Berita</p>
+          </div>
+          <div class="news-item" id="news-3">
+            <img src="https://picsum.photos/277/143?random=22" alt="Berita 3">
+            <p>Judul Berita</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="trending-sidebar" id="trending-sidebar">
+        <h3>Trending Hari Ini</h3>
+        <div class="trending-item">
+          <img src="https://picsum.photos/290/191?random=30" alt="Trending 1">
+          <div class="trending-label">
+            <span>Judul</span>
+            <button class="btn-trending">Baca</button>
+          </div>
+        </div>
+        <div class="trending-item">
+          <img src="https://picsum.photos/290/191?random=31" alt="Trending 2">
+          <div class="trending-label">
+            <span>Judul</span>
+            <button class="btn-trending">Baca</button>
+          </div>
+        </div>
+        <div class="dots" style="justify-content:center;margin-top:12px">
+          <span class="active"></span><span></span><span></span><span></span>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <!-- DATA SEDIA / PARTNER LOGOS -->
+  <section class="data-sedia" id="data-sedia">
+    <div class="container">
+      <h3 class="data-sedia-title">Data Sedia</h3>
+      <div class="logo-strip">
+        <div class="partner-logo">
+          <div class="partner-placeholder">Badan Litbang</div>
+        </div>
+        <div class="partner-logo">
+          <div class="partner-placeholder">Semarang Kota</div>
+        </div>
+        <div class="partner-logo">
+          <div class="partner-placeholder">Jateng Prov</div>
+        </div>
+        <div class="partner-logo">
+          <div class="partner-placeholder">Satu Data Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LAYANAN PERPUSNAS -->
+  <section class="perpusnas" id="perpusnas-section">
+    <div class="container">
+      <h2>LAYANAN PERPUSTAKAAN NASIONAL REPUBLIK INDONESIA</h2>
+      <div class="perpusnas-grid">
+        <a href="#" class="perpusnas-btn" id="perpusnas-ipusnas">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">IPUSNAS</span>
+            <span class="perpusnas-desc">PERPUSTAKAAN DIGITAL BERGERAK</span>
+          </div>
+        </a>
+        <a href="#" class="perpusnas-btn" id="perpusnas-opac">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">OPAC</span>
+            <span class="perpusnas-desc">ONLINE PUBLIC ACCES CATALOG</span>
+          </div>
+        </a>
+        <a href="#" class="perpusnas-btn" id="perpusnas-eres">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">E-RES</span>
+            <span class="perpusnas-desc">KOLEKSI DIGITAL BERLANGGAN</span>
+          </div>
+        </a>
+        <a href="#" class="perpusnas-btn" id="perpusnas-ios">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">IOS</span>
+            <span class="perpusnas-desc">INDONESIA ONESEARCH BY PERPUSNAS</span>
+          </div>
+        </a>
+        <a href="#" class="perpusnas-btn" id="perpusnas-isbn">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">ISBN</span>
+            <span class="perpusnas-desc">INTERNATIONAL STANDART BOOK NUMBER</span>
+          </div>
+        </a>
+        <a href="#" class="perpusnas-btn" id="perpusnas-kol">
+          <div class="perpusnas-icon">
+            <svg viewBox="0 0 24 24" fill="#a70000"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+          </div>
+          <div class="perpusnas-text">
+            <span class="perpusnas-label">K-OL</span>
+            <span class="perpusnas-desc">KEANGGOTAAN ONLINE PERPUSNAS</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- APLIKASI KAMI -->
+  <section class="aplikasi-kami" id="aplikasi-section">
+    <div class="container">
+      <h2>APLIKASI KAMI</h2>
+      <div class="aplikasi-logos">
+        <div class="app-logo">
+          <div class="app-placeholder">
+            <svg viewBox="0 0 60 60" width="50" height="50"><rect x="5" y="5" width="50" height="50" rx="8" fill="#a70000"/><text x="30" y="38" text-anchor="middle" fill="white" font-size="14" font-weight="bold">App</text></svg>
+          </div>
+        </div>
+        <div class="app-logo">
+          <div class="app-placeholder sibonday-logo">
+            <span class="sibonday-text">SiBonday</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + DATA LAINNYA -->
+  <section class="faq-section" id="faq-section">
+    <div class="container faq-grid">
+      <div>
+        <h2>Data Lainnya</h2>
+        <div class="accordion-item" id="acc-statistik">
+          <div class="accordion-header">Statistik Informasi <span>▼</span></div>
+        </div>
+        <div class="accordion-item" id="acc-profil">
+          <div class="accordion-header">Profil Pegawai <span>▼</span></div>
+        </div>
+        <div class="accordion-item" id="acc-regulasi">
+          <div class="accordion-header">Regulasi <span>▼</span></div>
+        </div>
+        <div class="accordion-item" id="acc-laporan">
+          <div class="accordion-header">Laporan Tahunan <span>▼</span></div>
+        </div>
+        <div class="accordion-item" id="acc-pengumuman">
+          <div class="accordion-header">Pengumuman <span>▼</span></div>
+        </div>
+      </div>
+      <div>
+        <h2>Pertanyaan Umum</h2>
+        <div class="accordion-item" id="acc-pinjam">
+          <div class="accordion-header">Bagaimana cara meminjam buku? <span>▼</span></div>
+        </div>
+        <div class="accordion-item open" id="acc-arsip">
+          <div class="accordion-header">Bagaimana cara mengajukan arsip? <span>▼</span></div>
+          <div class="accordion-body">Ajukan online lewat menu Layanan Arsip, isi formulir, dan lacak status langsung.</div>
+        </div>
+        <div class="accordion-item" id="acc-jam">
+          <div class="accordion-header">Jam operasional perpustakaan? <span>▼</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="container social-media-section">
+      <h3 class="social-title">Media <a href="#" class="social-link">Sosial</a></h3>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <div class="logo-icon footer-logo-icon">
+            <svg width="32" height="32" viewBox="0 0 40 40">
+              <rect x="2" y="2" width="16" height="16" fill="#e74c3c" rx="2"/>
+              <rect x="22" y="2" width="16" height="16" fill="#f39c12" rx="2"/>
+              <rect x="2" y="22" width="16" height="16" fill="#27ae60" rx="2"/>
+              <rect x="22" y="22" width="16" height="16" fill="#3498db" rx="2"/>
+            </svg>
+          </div>
+          <div class="footer-logo-text">
+            <span>DINAS ARSIP DAN PERPUSTAKAAN</span>
+            <span>KOTA SEMARANG</span>
+          </div>
+        </div>
+        <p>Badan Arsip dan Perpustakaan berkomitmen untuk mewujudkan layanan kearsipan yang atraktif dalam mendukung Semarang semakin hebat.</p>
+        <p class="footer-address-small">Jl. Prof. Sudarto No. 116, Kel. Sumurboto, Kec. Banyumanik, Kota Semarang, Jawa Tengah 50269</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="#" aria-label="X/Twitter"><svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>TAUTAN CEPAT</h4>
+        <ul>
+          <li><a href="#">Semarang Kota</a></li>
+          <li><a href="#">SIPPN Prov. Jateng</a></li>
+          <li><a href="#">Perpusnas</a></li>
+          <li><a href="#">ANRI</a></li>
+          <li><a href="#">Arpus Jateng</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>LAYANAN</h4>
+        <ul>
+          <li><a href="#">Form Permohonan Informasi</a></li>
+          <li><a href="#">Pengaduan Layanan Publik</a></li>
+          <li><a href="#">Pesan Ruang</a></li>
+          <li><a href="#">Survey Layanan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>KONTAK</h4>
+        <ul>
+          <li>Jl. Prof. Sudarto No. 116, Kota Semarang, Jawa Tengah 50269</li>
+          <li>024 7466215</li>
+          <li>dinas_arpus@semarangkota.go.id</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Badan Arsip dan Perpustakaan Kota Semarang. Seluruh hak cipta dilindungi Undang-Undang.
+    </div>
+  </footer>
+
+  <script>
+    // Accordion toggle
+    document.querySelectorAll('.accordion-header').forEach(header => {
+      header.addEventListener('click', () => {
+        header.parentElement.classList.toggle('open');
+      });
+    });
+
+    // News carousel auto-slide
+    let currentSlide = 0;
+    const dots = document.querySelectorAll('.news-card-footer .dots span');
+    setInterval(() => {
+      dots[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % dots.length;
+      dots[currentSlide].classList.add('active');
+    }, 4000);
+  </script>
+
+</body>
+</html>
